@@ -28,6 +28,10 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 
 <img src="https://cdn.sparkfun.com//assets/parts/1/8/2/0/08665-00.jpg" width="120" />
 
+- XBee Breakout Board
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzhIMxgCB5fzArZDMLX5PRlAlPj6LoWfLRhw&usqp=CAU" width="120" />
+
 - LSM9DS1 IMU
 
 <img src="https://cdn.sparkfun.com//assets/parts/1/1/6/3/3/13944-01.jpg" width="120" />
@@ -65,6 +69,10 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 - XBee S1 (Receiver)
 
 <img src="https://cdn.sparkfun.com//assets/parts/1/8/2/0/08665-00.jpg" width="120" />
+
+- XBee Breakout Board
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzhIMxgCB5fzArZDMLX5PRlAlPj6LoWfLRhw&usqp=CAU" width="120" />
 
 - VL53L0X ToF Sensor
 
