@@ -146,6 +146,8 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 
 <img width="900" alt="Picture3" src="https://user-images.githubusercontent.com/98547699/165207024-c7c89e75-264d-4a2d-9645-2d527b72fbd2.PNG">
 
+**Note:** We noticed that with just the battery pack, the mbed doesn't have _quite_ enough power to drive all of the components. For small scale driving tests, we recommend also plugging the micro USB into the mbed (from a computer) to provide it the little extra power it needs.
+
 ## XBee Setup
 
 Both XBee devices must be configured properly before they will be able to successfully communicate with each other. The following are the steps required to correctly configure the devices.
