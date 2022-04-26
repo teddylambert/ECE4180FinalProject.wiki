@@ -75,9 +75,10 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 
 ## Software
 
-All of the mbed software and libraries can be found in the code tab of this repository, or on the below-linked pages:
+All of the mbed software and libraries can be found in the code tab of this repository. The below-linked pages contain the `main.cpp` programs for each system:
 
 Control Glove Code: [[Control Glove Code]]
+
 Car Code: [[Car Code]]
 
 ## Demo
