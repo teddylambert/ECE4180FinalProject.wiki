@@ -150,6 +150,8 @@ Control Glove Code: [[Control Glove Code]]
 Car Code: [[Car Code]]
 
 ## Demo
+Click on the thumbnail below to watch the demo on YouTube
 
+[![Demo Video](http://img.youtube.com/vi/x4eUlWegy00/0.jpg)](http://www.youtube.com/watch?v=x4eUlWegy00 "Video Title")
 
 
