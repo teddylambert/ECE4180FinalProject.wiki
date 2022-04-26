@@ -12,7 +12,7 @@ The control glove is used to drive and activate I/O devices on the car. An mbed,
 <img src="https://user-images.githubusercontent.com/13473151/165199437-85c3db04-9af2-406a-9c86-2469a945d428.JPG" width="302" height="403" />
 
 ### Car
-The 2-wheel car drives and turns on the I/O devices as commanded from the control glove. For the construction of the car, the Sparkfun Shadow Chassis was used. Attached to the chassis are an mbed, XBee, motors + motor driver, RPG, ToF sensor, speaker, photocell, and various LEDs. The XBee will read in any control or I/O instructions from the control glove and relay the corresponding motor or I/O commands to the various devices. The ToF sensor will used as forward collision detection. If the robot is within X distance of a barrier it will automatically stop movement and back up slightly. The value of X will be set by the RPG so that the user can control how closely the robot should be allowed to get to barriers. The photocell will be used to detect low light conditions, and automatically turn on the headlights if needed. The other LEDs are used for turn signals, backup lights, and brake lights.
+The 2-wheel car drives and turns on the I/O devices as commanded from the control glove. For the construction of the car, the Sparkfun Shadow Chassis was used. Attached to the chassis are an mbed, XBee, motors + motor driver, RPG, ToF sensor, speaker, photocell, and various LEDs. The XBee will read in any control or I/O instructions from the control glove and relay the corresponding motor or I/O commands to the various devices. The ToF sensor will used as forward collision detection. If the robot is within X distance of a barrier it will automatically stop movement and back up slightly. The value of X will be set by the RPG so that the user can control how closely the robot should be allowed to get to barriers. The photocell will be used to detect low light conditions, and automatically turn on the headlights if needed. The other LEDs are used for turn signals, backup lights, and brake lights. All of this operation is controlled using the mbed RTOS.
 
 <img src="https://user-images.githubusercontent.com/13473151/165199980-4f83688d-c45f-4fb6-87a5-cca78719b35d.JPG" width="302" height="403" />
 
@@ -21,10 +21,34 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 
 ### Control Glove:
 - mbed LPC1768
+
+<img src="https://a.pololu-files.com/picture/0J3125.1200.jpg?28bb58b9f86b823615475f062ba3ed2b" width="120" height="105"/>
+
 - XBee S1 (Coordinator)
 - LSM9DS1 IMU
-- Flex Potentiometer (+ 10kOhm resistor)
+- Flex Potentiometer + 10kOhm resistor
 - 5-Way Switch
+- 4 AA Battery Pack
+- Barrel Jack Adapter
+- Breadboard
+- Jumper wires
+
+### Car:
+- mbed LPC1768
+
+<img src="https://a.pololu-files.com/picture/0J3125.1200.jpg?28bb58b9f86b823615475f062ba3ed2b" width="120" height="105"/>
+
+- XBee S1 (Receiver)
+- VL53L0X ToF Sensor
+- Speaker
+- 2N2222 Transistor + 1kOhm resistor
+- LEDs (various colors) + resistors, x10
+- Sparkfun Shadow Chassis
+- 65 mm Hobby Motor Rubber Tire x2
+- Hobby Gearmotor x2
+- Rotary Pulse Generator
+- Dual H-Bridge Motor Driver
+- Phototransistor + 10kOhm Resistor
 - 4 AA Battery Pack
 - Barrel Jack Adapter
 - Breadboard
