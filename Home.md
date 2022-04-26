@@ -136,7 +136,7 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 
 ### Car:
 
-<img width="900" alt="Picture1" src="https://user-images.githubusercontent.com/13473151/165202289-30fdc2fb-4048-480f-922e-ae8197201ac6.png">
+![Block Diagram drawio](https://user-images.githubusercontent.com/98547699/165206642-98918056-5f17-4047-81df-180f7ed0767e.png)
 
 
 ## XBee Setup
