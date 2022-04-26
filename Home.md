@@ -47,8 +47,14 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 - Barrel Jack Adapter
 
 <img src="https://image.made-in-china.com/2f0j00tqsUocSPCCbz/2-1mm-Breadboard-Friendly-DC-Barrel-Power-Jack-Connector-for-Raspberry-Pi.jpg" width="120" />
+
 - Breadboard
+
+<img src="https://m.media-amazon.com/images/I/615H1lKSM4L._SL1200_.jpg" width="120" />
+
 - Jumper wires
+
+<img src="https://m.media-amazon.com/images/I/414Fn43RXVL._AC_.jpg" width="120" />
 
 ### Car:
 - mbed LPC1768
@@ -56,13 +62,39 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 <img src="https://a.pololu-files.com/picture/0J3125.1200.jpg?28bb58b9f86b823615475f062ba3ed2b" width="120" />
 
 - XBee S1 (Receiver)
+
+<img src="https://cdn.sparkfun.com//assets/parts/1/8/2/0/08665-00.jpg" width="120" />
+
 - VL53L0X ToF Sensor
+
+<img src="https://cdn1.botland.store/97561-large_default/vl53l0x-time-of-flight-i2c-distance-sensor-adafruit-3317.jpg" width="120" />
+
 - Speaker
+
+<img src="https://www.parts-express.com/SSP%20Applications/PartsExpress@SuiteCentric/SCA%202019.1/img/299-016_HR_0.default.jpg?resizeid=104&resizeh=600&resizew=600" width="120" />
+
 - 2N2222 Transistor + 1kOhm resistor
-- LEDs (various colors) + resistors, x10
+
+<img src="https://cdn3.volusion.com/btfzd.umflq/v/vspfiles/photos/150-2.gif?v-cache=1462217576" width="120" />
+<img src="https://www.spikenzielabs.com/Catalog/images/medium/LabsImages/RES1K_MED.jpg" width="120" />
+
+- LEDs (various colors x10) + 330 Ohm resistors (x10)
+
+<img src="http://www.ledsupply.com/blog/wp-content/uploads/2016/06/17-300x250.jpg" width="120" />
+<img src="https://5.imimg.com/data5/RG/WR/MY-2197165/wire-type-transformer-500x500.jpg" width="120" />
+
 - Sparkfun Shadow Chassis
+
+<img src="https://cdn.sparkfun.com//assets/parts/1/0/5/6/0/13301-Action01.jpg" width="120" />
+
 - 65 mm Hobby Motor Rubber Tire x2
+
+<img src="https://www.kr4.us/thumbnail.asp?file=https://d2kmb61w1swc5t.cloudfront.net/images/13259-03.jpg&maxx=50&maxy=0" width="120" />
+
 - Hobby Gearmotor x2
+
+<img src="https://cdn.sparkfun.com//assets/parts/1/0/5/6/1/13302-01b.jpg" width="120" />
+
 - Rotary Pulse Generator
 - Dual H-Bridge Motor Driver
 - Phototransistor + 10kOhm Resistor
