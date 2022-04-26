@@ -136,7 +136,6 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 
 ### Car:
 
-![Block Diagram drawio](https://user-images.githubusercontent.com/98547699/165205862-ac18b253-e555-4c84-b83c-e0b6ae952692.png)
 <img width="900" alt="Picture1" src="https://user-images.githubusercontent.com/13473151/165202289-30fdc2fb-4048-480f-922e-ae8197201ac6.png">
 
 
