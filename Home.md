@@ -66,7 +66,7 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 
 <img src="https://a.pololu-files.com/picture/0J3125.1200.jpg?28bb58b9f86b823615475f062ba3ed2b" width="120" />
 
-- XBee S1 (Receiver)
+- XBee S1 (End Point)
 
 <img src="https://cdn.sparkfun.com//assets/parts/1/8/2/0/08665-00.jpg" width="120" />
 
@@ -147,6 +147,53 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 <img width="900" alt="Picture3" src="https://user-images.githubusercontent.com/98547699/165207024-c7c89e75-264d-4a2d-9645-2d527b72fbd2.PNG">
 
 ## XBee Setup
+
+Both XBee devices must be configured properly before they will be able to successfully communicate with each other. The following are the steps required to correctly configure the devices.
+
+### Parts Needed:
+- [XCTU Software](https://hub.digi.com/support/products/xctu/)
+- XBee S1 x2
+
+<img src="https://cdn.sparkfun.com//assets/parts/1/8/2/0/08665-00.jpg" width="120" />
+
+- XBee Explorer
+
+<img src="https://cdn.sparkfun.com//assets/parts/7/8/6/5/11697-01b.jpg" width="120" />
+
+### Configuration
+
+After installing XCTU fire up the software, plug one of the XBee modules into the Explorer, and plug the USB explorer into the computer. It doesn't matter which XBee you program first, just know you will need to program one as the Coordinator and one as the End Point. The Coordinator will go on the Control Glove, and the End Point on the Car. Mark the XBee modules somehow so you don't forget which is configured as which!
+
+1. Click on the "Discover Devices" button, and add the XBee serial device that shows up. The normal port parameters should be fine
+<img width="300" alt="XBee_discover_devices" src="https://user-images.githubusercontent.com/13473151/165208032-80a7ed64-87a1-4ee3-b65f-a4f378bbdf51.png">
+
+2. A configuration screen that looks similar to the one below should appear. 
+<img width="300" alt="XBee_config" src="https://user-images.githubusercontent.com/13473151/165208257-f40eae19-6208-4891-871d-bb0beaf6f66f.png">
+
+There are a few main parameters we will be changing: 
+
+- **CH Channel:** This is the unique channel ID that the XBees communicate on. It can be any arbitrary value between 0x0 and 0xFFFF, however **it must be the same on both XBees**. I chose "0xC"
+
+- **ID PAN ID:** This another unique ID the XBees use. Again, it can be any arbitrary numerical value however **it must be the same on both XBees**. I chose "4180"
+
+- **DH Destination Address High, DL Destination Address Low, MY My Address:** These valus determine which other devices the current XBee can communicate with. For example, if DH = 0 and DH = 1, that XBee could only communicate with another XBee that has its MY = 1.
+For our system, the following configuration will suffice:
+
+|       | End Point | Coordinator |
+| ----- | --------- | ----------- |
+| DH    | 0        | 0 |
+| DL    | 0        | 1 |
+| MY    | 1        | 0 |
+
+- **CE Coordinator Enable:** This value determines which XBee is used as the Coordinator (can send data) and which is used as the End Point (can only receive data). On the Coordinator, select the "Coordinator" option. On the End Point, select the "EndUser" option
+
+- **Baud Rate:** This is the baud rate that will be used for the mbed to communicate with the XBee modules. Make sure it is set to 9600 on both devices.
+
+After all of these settings have been changed, click the "Write" button to save the changes to the XBee.
+
+Once both boards have been configured, you're ready to get them talking!
+
+
 
 ## Software
 
