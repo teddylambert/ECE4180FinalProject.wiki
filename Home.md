@@ -34,7 +34,8 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 
 - Flex Potentiometer + 10kOhm resistor
 
-<img src="https://www.mouser.com/images/sparkfun/images/sen-10264_SPL.jpg" width="120" />
+<img src="https://d12elhfsqslwlk.cloudfront.net/pub/media/catalog/product/cache/554e5ee46389e28ce15edd05c0f0dce1/S/-/S-10264-01-S.jpg" width="120" />
+<img src="https://www.spikenzielabs.com/Catalog/images/medium/LabsImages/RES10K_MED.jpg" width ="120" />
 
 - 5-Way Switch
 
@@ -96,12 +97,33 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 <img src="https://cdn.sparkfun.com//assets/parts/1/0/5/6/1/13302-01b.jpg" width="120" />
 
 - Rotary Pulse Generator
+
+<img src="https://cdn.sparkfun.com//assets/parts/7/9/3/3/11722-05.jpg" width="120" />
+
 - Dual H-Bridge Motor Driver
+
+<img src="https://cdn.sparkfun.com//assets/parts/1/2/4/8/2/14450a-01.jpg" width="120" />
+
 - Phototransistor + 10kOhm Resistor
+
+<img src="https://cdn.sparkfun.com//assets/parts/2/4/6/2/09088-02-L.jpg" width="120" />
+<img src="https://www.spikenzielabs.com/Catalog/images/medium/LabsImages/RES10K_MED.jpg" width ="120" />
+
 - 4 AA Battery Pack
+
+<img src="https://cdn.sparkfun.com//assets/parts/3/8/9/9/09835-01a.jpg" width="120" />
+
 - Barrel Jack Adapter
+
+<img src="https://image.made-in-china.com/2f0j00tqsUocSPCCbz/2-1mm-Breadboard-Friendly-DC-Barrel-Power-Jack-Connector-for-Raspberry-Pi.jpg" width="120" />
+
 - Breadboard
+
+<img src="https://m.media-amazon.com/images/I/615H1lKSM4L._SL1200_.jpg" width="120" />
+
 - Jumper wires
+
+<img src="https://m.media-amazon.com/images/I/414Fn43RXVL._AC_.jpg" width="120" />
 
 
 
