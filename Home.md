@@ -26,13 +26,26 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 
 - XBee S1 (Coordinator)
 
-<NEXT IMAGE GOES HERE>
+<img src="https://cdn.sparkfun.com//assets/parts/1/8/2/0/08665-00.jpg" width="120" />
 
 - LSM9DS1 IMU
+
+<img src="https://cdn.sparkfun.com//assets/parts/1/1/6/3/3/13944-01.jpg" width="120" />
+
 - Flex Potentiometer + 10kOhm resistor
+
+<img src="https://www.mouser.com/images/sparkfun/images/sen-10264_SPL.jpg" width="120" />
+
 - 5-Way Switch
+
+<img src="https://cdn.sparkfun.com//assets/parts/6/7/2/4/11187-01a.jpg" width="120" />
+
 - 4 AA Battery Pack
+
+<img src="https://cdn.sparkfun.com//assets/parts/3/8/9/9/09835-01a.jpg" width="120" />
+
 - Barrel Jack Adapter
+
 - Breadboard
 - Jumper wires
 
