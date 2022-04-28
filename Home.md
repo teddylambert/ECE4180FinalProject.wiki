@@ -7,12 +7,12 @@
 The goal of the project is to have a wirelessly controllable 2-wheel robot. The robot will also have smart scalable collision detection, allowing the user full driving ability without fear of crashing. For wireless communication, XBee S1 radio modules are used. The system is broken into two main parts: The Control Glove and the Car
 
 ### Control Glove
-The control glove is used to drive and activate I/O devices on the car. An mbed, along with an IMU, XBee S1, 5-way switch, and flex potentiometer are affixed to a glove. The IMU detects the tilt/accelerometer reading of the user's hand, and use the value to determine the driving direction (forward, backward, turn left, turn right). The flex potentiometer is taped to the index finger of the glove, and the value determines the speed (tighter fist = faster speed). Therefore, by tilting and/or making a fist with your hand, the user can move the robot. The 5-way switch will be used to trigger various I/O devices. Clicking the switch will beep a horn on the car, and clicking left and right will turn on the left and right turn signals respectively. These control instructions will be sent to the robot using the XBee. All of this operation is controlled using the mbed RTOS.
+The control glove is used to drive and activate I/O devices on the car. An mbed, along with an IMU, XBee S1, 5-way switch, and flex potentiometer are affixed to a glove. The IMU detects the tilt/accelerometer reading of the user's hand, and uses the value to determine the driving direction (forward, backward, turn left, turn right). The flex potentiometer is taped to the index finger of the glove, and the value determines the speed (tighter fist = faster speed). Therefore, by tilting and/or making a fist with your hand, the user can move the robot. The 5-way switch will be used to trigger various I/O devices. Clicking the switch will beep a horn on the car, and clicking left and right will turn on the left and right turn signals respectively. These control instructions will be sent to the robot using the XBee. All of this operation is controlled using the mbed RTOS.
 
 <img src="https://user-images.githubusercontent.com/13473151/165199437-85c3db04-9af2-406a-9c86-2469a945d428.JPG" width="302" />
 
 ### Car
-The 2-wheel car drives and turns on the I/O devices as commanded from the control glove. For the construction of the car, the Sparkfun Shadow Chassis was used. Attached to the chassis are an mbed, XBee, motors + motor driver, RPG, ToF sensor, speaker, photocell, and various LEDs. The XBee will read in any control or I/O instructions from the control glove and relay the corresponding motor or I/O commands to the various devices. The ToF sensor will used as forward collision detection. If the robot is within X distance of a barrier it will automatically stop movement and back up slightly. The value of X will be set by the RPG so that the user can control how closely the robot should be allowed to get to barriers. The photocell will be used to detect low light conditions, and automatically turn on the headlights if needed. The other LEDs are used for turn signals, backup lights, and brake lights. All of this operation is controlled using the mbed RTOS.
+The 2-wheel car drives and turns on the I/O devices as commanded from the control glove. For the construction of the car, the Sparkfun Shadow Chassis was used. Attached to the chassis are an mbed, XBee, motors + motor driver, RPG, ToF sensor, speaker, photocell, and various LEDs. The XBee will read any control or I/O instructions from the control glove and relay the corresponding motor or I/O commands to the various devices. The ToF sensor will be used for front collision detection. If the robot is within X distance of a barrier it will automatically stop movement and back up slightly. The value of X will be set by the RPG so that the user can control how closely the robot should be allowed to get to barriers. The photocell will be used to detect low light conditions, and automatically turn on the headlights if needed. The other LEDs are used for turn signals, backup lights, and brake lights. All of this operation is controlled using the mbed RTOS.
 
 <img src="https://user-images.githubusercontent.com/13473151/165199980-4f83688d-c45f-4fb6-87a5-cca78719b35d.JPG" width="302" />
 
@@ -146,7 +146,7 @@ The 2-wheel car drives and turns on the I/O devices as commanded from the contro
 
 <img width="900" alt="Picture3" src="https://user-images.githubusercontent.com/98547699/165207024-c7c89e75-264d-4a2d-9645-2d527b72fbd2.PNG">
 
-**Note:** We noticed that with just the battery pack connected to the Vin pin, the mbed doesn't have _quite_ enough power to drive all of the components. For small scale driving tests, we recommend also plugging the micro USB into the mbed (from a computer) to provide it the little extra power it needs.
+**Note:** We noticed that with just the battery pack connected to the Vin pin, the mbed doesn't have _quite_ enough power to drive all of the components. For small-scale driving tests, we recommend also plugging the micro USB into the mbed (from a computer) to provide it the little extra power it needs.
 
 ## XBee Setup
 
@@ -176,9 +176,9 @@ There are a few main parameters we will be changing:
 
 - **CH Channel:** This is the unique channel ID that the XBees communicate on. It can be any arbitrary value between 0x0 and 0xFFFF, however **it must be the same on both XBees**. I chose "0xC"
 
-- **ID PAN ID:** This another unique ID the XBees use. Again, it can be any arbitrary numerical value however **it must be the same on both XBees**. I chose "4180"
+- **ID PAN ID:** This is another unique ID the XBees use. Again, it can be any arbitrary numerical value however **it must be the same on both XBees**. I chose "4180"
 
-- **DH Destination Address High, DL Destination Address Low, MY My Address:** These valus determine which other devices the current XBee can communicate with. For example, if DH = 0 and DH = 1, that XBee could only communicate with another XBee that has its MY = 1.
+- **DH Destination Address High, DL Destination Address Low, MY My Address:** These values determine which other devices the current XBee can communicate with. For example, if DH = 0 and DH = 1, that XBee could only communicate with another XBee that has its MY = 1.
 For our system, the following configuration will suffice:
 
 |       | End Point | Coordinator |
